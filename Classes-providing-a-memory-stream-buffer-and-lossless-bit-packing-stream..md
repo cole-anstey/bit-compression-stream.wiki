@@ -14,7 +14,9 @@ Without packing 179 bytes would have been used; but with the lossless packing on
 Write to Memory Stream
 ----------------------
  1bits          1
+
  2bits          3
+
  3bits          7
  4bits         15
  5bits         31
