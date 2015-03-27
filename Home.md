@@ -13,7 +13,9 @@ These values are then reread back to check that the values match.
 Without packing 179 bytes would have been used; but with the lossless packing only 118 bytes.  A saving of 61 bytes !
 
 `Write to Memory Stream`
+
 `----------------------`
+
 ` 1bits          1`
 
 ` 2bits          3`
@@ -83,7 +85,9 @@ Without packing 179 bytes would have been used; but with the lossless packing on
 `Eating, Sleeping, Coding and Repeating.`
 
 `Read from Memory Stream`
+
 `-----------------------`
+
 ` 1bits          1`
 
 ` 2bits          3`
