@@ -11,7 +11,7 @@ The following is the output from a simply written test program.
 These values are then reread back to check that the values match.
 
 Without packing 179 bytes would have been used; but with the lossless packing only 118 bytes.  A saving of 61 bytes !
-
+`
 Write to Memory Stream
 ----------------------
  1bits          1
@@ -153,3 +153,4 @@ Hello COLE
 Eating, Sleeping, Coding and Repeating.
 
 Uncompressed bytes: 179 Compressed bytes: 118  Byte difference: 61
+`
