@@ -1,5 +1,5 @@
-*bit-compression-stream* by Cole Anstey 
-# Classes providing a memory stream buffer and lossless bit packing stream.
+**bit-compression-stream** by Cole Anstey 
+### Classes providing a memory stream buffer and lossless bit packing stream.
 
 These classes provide a memory stream buffer and lossless bit packing stream.  This can useful when transmitting data across a network or persisting to a file.
 
