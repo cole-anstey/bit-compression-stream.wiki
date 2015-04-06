@@ -2,7 +2,7 @@
 
 ** Classes providing a memory stream buffer and lossless bit packing stream.**
 
-These classes provide a memory stream buffer and lossless bit packing stream.  This can useful when transmitting data across a network or persisting to a file.
+These classes provide a memory stream buffer and a lossless bit packing stream.  This can useful when transmitting data across a network or persisting to a file.
 
 An application may be using a 32-bit integer; but only actually using 19-bits of it subsequently wasting 13-bits.
 Limiting the amount of bits with this technique can significantly reduce the size of any data.
